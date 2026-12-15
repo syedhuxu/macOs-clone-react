@@ -1,3 +1,4 @@
+import DateTime from "./DateTime";
 import "./nav.scss";
 const Nav = () => {
   return (
@@ -22,7 +23,17 @@ const Nav = () => {
           <p>Terminal</p>
         </div>
       </div>
-      <div className="right"></div>
+      <div className="right">
+        <div className="nav-icon">
+          <img
+            src="https://raw.githubusercontent.com/ankurdotio/mac-os/8ac7211021508f06721efd855966ad8a74a0f681/public/navbar-icons/wifi.svg"
+            alt="wifi-svg"
+          />
+        </div>
+        <div className="nav-item">
+          <DateTime />
+        </div>
+      </div>
     </nav>
   );
 };
