@@ -11,6 +11,9 @@ const MacWindow = () => {
             <div className="dot yellow"></div>
             <div className="dot green"></div>
           </div>
+          <div className="title">
+            <p>syedhuzaif -zsh</p>
+          </div>
         </div>
         <div className="main-content"></div>
       </div>
