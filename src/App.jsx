@@ -10,7 +10,9 @@ const App = () => {
     <main>
       <Nav />
       <Dock />
-      <MacWindow />
+      <MacWindow>
+        <h1>Hello World</h1>
+      </MacWindow>
     </main>
   );
 };

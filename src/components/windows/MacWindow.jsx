@@ -1,7 +1,8 @@
+/* eslint-disable no-unused-vars */
 import { Rnd } from "react-rnd";
 import "./window.scss";
 
-const MacWindow = ({children}) => {
+const MacWindow = ({ children }) => {
   return (
     <Rnd>
       <div className="window">
@@ -15,7 +16,7 @@ const MacWindow = ({children}) => {
             <p>syedhuzaif -zsh</p>
           </div>
         </div>
-        <div className="main-content"></div>
+        <div className="main-content">{children}</div>
       </div>
     </Rnd>
   );
