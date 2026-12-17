@@ -1,6 +1,6 @@
 .window {
-  height: 200px;
-  width: 400px;
+  height: 300px;
+  width: 500px;
   background-color: #111;
   border-radius: 0.5rem;
   overflow: hidden;
@@ -45,5 +45,8 @@
         background-color: rgba(255, 255, 0, 0.795);
       }
     }
+  }
+  .main-content {
+    height: 100%;
   }
 }
