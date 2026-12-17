@@ -1,7 +1,7 @@
 import { Rnd } from "react-rnd";
 import "./window.scss";
 
-const MacWindow = () => {
+const MacWindow = ({children}) => {
   return (
     <Rnd>
       <div className="window">
