@@ -1,21 +1,30 @@
 /* eslint-disable no-unused-vars */
-import MarkDown from "react-markdown";
-import { useEffect, useState } from "react";
-import MacWindow from "./MacWindow";
+import React, { useEffect, useState } from "react";
 import Markdown from "react-markdown";
+import SyntaxHighlighter from "react-syntax-highlighter";
+import { atelierDuneDark } from "react-syntax-highlighter/dist/esm/styles/hljs";
+import MacWindow from "./MacWindow";
 import "./notes.scss";
-const Note = () => {
-  const [markDown, setMarkDown] = useState(null);
+
+const Note = ({ windowName, setWindowsState }) => {
+  const [markdown, setMarkdown] = useState(null);
 
   useEffect(() => {
     fetch("/note.txt")
       .then((res) => res.text())
-      .then((text) => setMarkDown(text));
+      .then((text) => setMarkdown(text));
   }, []);
+
   return (
-    <MacWindow>
+    <MacWindow windowName={windowName} setWindowsState={setWindowsState}>
       <div className="note-window">
-        {Markdown ? <Markdown>{markDown}</Markdown> : <p>Loading...</p>}
+        {markdown ? (
+          <SyntaxHighlighter language="typescript" style={atelierDuneDark}>
+            {markdown}
+          </SyntaxHighlighter>
+        ) : (
+          <p>Loading...</p>
+        )}
       </div>
     </MacWindow>
   );
