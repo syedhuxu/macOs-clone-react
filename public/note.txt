@@ -1,0 +1,115 @@
+/**
+ * @file: profile.config.ts
+ * @author: Syed Mohammad Huzaif
+ * @github: https://github.com/syedhuxu
+ * @summary: MCA candidate & full-stack MERN developer focused on backend APIs and clean UI.
+ */
+
+// --------------------------------------------------
+// 1. CORE DEPENDENCIES & SKILLS
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: [
+    "React.js (Vite)",
+    "JavaScript (ES6+)",
+    "SCSS / CSS3",
+    "HTML5",
+  ],
+  backend: [
+    "Node.js",
+    "Express.js",
+    "MongoDB / Mongoose",
+    "REST APIs & JWT Auth",
+  ],
+  languages: [
+    "JavaScript",
+    "Core Java",
+    "C++",
+    "Python",
+  ],
+  tools: [
+    "Git & GitHub",
+    "Render",
+    "VS Code",
+    "Matplotlib",
+  ],
+};
+
+// --------------------------------------------------
+// 2. FEATURED PROJECTS (Reverse Chronological)
+// --------------------------------------------------
+
+class ProjectHistory {
+  /**
+   * HABIT TRACKER (MERN)
+   * @period Dec 2026 - Present
+   * @repo github.com/syedhuxu/habit-tracker-mern
+   */
+  public async HabitTracker(): Promise<ProjectSummary> {
+    const stack = ["React", "Express", "MongoDB", "JWT Cookies", "bcrypt"];
+    const apiRoutes = 8; // 3 auth routes + 5 /api/habits routes
+
+    // Features
+    const auth = "HTTP-only JWT cookie authentication middleware";
+    const streaks = "Server-side daily streak calculation (YYYY-MM-DD)";
+    const reliability = "Duplicate-per-day guards & central error handler";
+
+    return { stack, apiRoutes, auth, streaks, reliability };
+  }
+
+  /**
+   * PERSONAL EXPENSE TRACKER (MERN)
+   * @period 2026
+   * @repo expense-tracker-mern
+   */
+  public async ExpenseTracker(): Promise<ProjectSummary> {
+    const stack = ["React", "Node.js", "Express", "MongoDB"];
+    const deployment = "Render (Static Site + Web Service)";
+    const ui = "Minimal React dashboard for tracking personal expenses";
+
+    return { stack, deployment, ui };
+  }
+
+  /**
+   * NOTES REST API
+   * @period 2026
+   */
+  public NotesAPI(): void {
+    const stack = ["Node.js", "Express", "Mongoose", "MongoDB"];
+    const focus = "Clean CRUD backend architecture and schema design";
+  }
+}
+
+// --------------------------------------------------
+// 3. ACADEMIC & TEAM WORK
+// --------------------------------------------------
+
+interface AcademicProject {
+  title: string;
+  role: string;
+  highlights: string;
+}
+
+const highlights: AcademicProject[] = [
+  {
+    title: "DF Trace 101 (Digital Forensics Investigation)",
+    role: "Acquisition Specialist & Reporting Officer",
+    highlights: "WinPmem RAM capture, Guymager imaging, SHA-256 chain of custody",
+  },
+  {
+    title: "Core CS & Data Science Coursework",
+    role: "MCA Candidate",
+    highlights: "DSA (C++), File Organization, Core Java, ML & Python EDA",
+  },
+];
+
+// --------------------------------------------------
+// 4. ACADEMIC BACKGROUND
+// --------------------------------------------------
+
+const education = new Map<string, string>([
+  ["Master of Computer Applications (MCA)", "In Progress — Focus on Backend, DSA & ML"],
+]);
+
+export default new ProjectHistory();
