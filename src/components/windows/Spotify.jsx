@@ -5,7 +5,7 @@ import "./spotify.scss";
 
 const Spotify = () => {
   return (
-    <MacWindow>
+    <MacWindow width="30vw" height="70vh">
       <div className="spotify-window">
         <iframe
           data-testid="embed-iframe"
