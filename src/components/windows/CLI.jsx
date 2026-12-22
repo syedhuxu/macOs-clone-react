@@ -2,7 +2,7 @@
 import React from "react";
 import MacWindow from "./MacWindow";
 import TerminalModule from "react-console-emulator";
-import "./cli.scss";
+import "./Cli.scss";
 
 const Terminal = TerminalModule.default || TerminalModule;
 
