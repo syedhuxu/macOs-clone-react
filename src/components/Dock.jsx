@@ -2,52 +2,95 @@
 import React from "react";
 import "./dock.scss";
 
-const Dock = () => {
+const Dock = ({ windowsState, setWindowsState }) => {
   return (
     <footer className="dock">
-      <div className="icon github">
+      <div
+        onClick={() => {
+          setWindowsState((state) => ({ ...state, github: true }));
+        }}
+        className="icon github"
+      >
         <img
           src="https://raw.githubusercontent.com/ankurdotio/mac-os/8ac7211021508f06721efd855966ad8a74a0f681/public/doc-icons/github.svg"
           alt="github-svg"
         />
       </div>
-      <div className="icon note">
+      <div
+        onClick={() => {
+          setWindowsState((state) => ({ ...state, note: true }));
+        }}
+        className="icon note"
+      >
         <img
           src="https://raw.githubusercontent.com/ankurdotio/mac-os/8ac7211021508f06721efd855966ad8a74a0f681/public/doc-icons/note.svg"
           alt="note-svg"
         />
       </div>
-      <div className="icon pdf">
+      <div
+        onClick={() => {
+          setWindowsState((state) => ({ ...state, resume: true }));
+        }}
+        className="icon pdf"
+      >
         <img
           src="https://raw.githubusercontent.com/ankurdotio/mac-os/8ac7211021508f06721efd855966ad8a74a0f681/public/doc-icons/pdf.svg"
           alt="pdf-svg"
         />
       </div>
-      <div className="icon calender">
+      <div
+        onClick={() => {
+          window.open("https://calendar.google.com/", "_blank");
+        }}
+        className="icon calender"
+      >
         <img
           src="https://raw.githubusercontent.com/ankurdotio/mac-os/8ac7211021508f06721efd855966ad8a74a0f681/public/doc-icons/calender.svg"
           alt="calender-svg"
         />
       </div>
-      <div className="icon spotify">
+      <div
+        onClick={() => {
+          setWindowsState((state) => ({ ...state, spotify: true }));
+        }}
+        className="icon spotify"
+      >
         <img
           src="https://raw.githubusercontent.com/ankurdotio/mac-os/8ac7211021508f06721efd855966ad8a74a0f681/public/doc-icons/spotify.svg"
           alt="spotify-svg"
         />
       </div>
-      <div className="icon mail">
+      <div
+        onClick={() => {
+          window.open("mailto:ankur@example.com", "_blank");
+        }}
+        className="icon mail"
+      >
         <img
           src="https://raw.githubusercontent.com/ankurdotio/mac-os/8ac7211021508f06721efd855966ad8a74a0f681/public/doc-icons/mail.svg"
           alt="mail-svg"
         />
       </div>
-      <div className="icon link">
+      <div
+        onClick={() => {
+          window.open(
+            "https://www.linkedin.com/in/ankur-prajapati-177542231/",
+            "_blank",
+          );
+        }}
+        className="icon link"
+      >
         <img
           src="https://raw.githubusercontent.com/ankurdotio/mac-os/8ac7211021508f06721efd855966ad8a74a0f681/public/doc-icons/link.svg"
           alt="link-svg"
         />
       </div>
-      <div className="icon cli">
+      <div
+        onClick={() => {
+          setWindowsState((state) => ({ ...state, CLI: true }));
+        }}
+        className="icon cli"
+      >
         <img
           src="https://raw.githubusercontent.com/ankurdotio/mac-os/8ac7211021508f06721efd855966ad8a74a0f681/public/doc-icons/cli.svg"
           alt="cli-svg"
